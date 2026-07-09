@@ -1,0 +1,180 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --msa-red: #e30613;
+        --msa-black: #111111;
+        --msa-white: #ffffff;
+        color-scheme: light;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        background: var(--msa-white);
+        color: var(--msa-black);
+    }
+}
+
+@layer components {
+    .btn-primary {
+        @apply bg-black text-white border-black hover:bg-gray-900 hover:border-gray-900 focus:ring-2 focus:ring-black focus:ring-offset-2;
+    }
+
+    .btn-secondary {
+        @apply bg-[var(--msa-red)] text-white border-[var(--msa-red)] hover:bg-red-700 hover:border-red-700 focus:ring-2 focus:ring-[var(--msa-red)] focus:ring-offset-2;
+    }
+
+    .btn-danger {
+        @apply bg-[var(--msa-red)] text-white border-[var(--msa-red)] hover:bg-red-700 hover:border-red-700 focus:ring-2 focus:ring-[var(--msa-red)] focus:ring-offset-2;
+    }
+
+    .btn-outline {
+        @apply bg-white text-gray-700 border-gray-300 hover:bg-gray-50 hover:border-gray-400 focus:ring-2 focus:ring-gray-400 focus:ring-offset-2;
+    }
+
+    .input-field {
+        @apply bg-white border-gray-300 text-gray-900 placeholder-gray-400 focus:border-[var(--msa-red)] focus:ring-2 focus:ring-[var(--msa-red)] focus:ring-opacity-20;
+    }
+
+    .card {
+        @apply bg-white border-gray-200 shadow-sm;
+    }
+
+    .badge-primary {
+        @apply bg-black text-white;
+    }
+
+    .badge-secondary {
+        @apply bg-[var(--msa-red)] text-white;
+    }
+
+    .badge-success {
+        @apply bg-green-600 text-white;
+    }
+
+    .badge-warning {
+        @apply bg-amber-500 text-white;
+    }
+
+    .badge-danger {
+        @apply bg-[var(--msa-red)] text-white;
+    }
+
+    .link {
+        @apply text-gray-500 hover:text-[var(--msa-red)];
+    }
+}
+
+@layer utilities {
+    /* Mobile-first responsive utilities */
+    .container-mobile {
+        @apply px-4 sm:px-6 lg:px-8;
+    }
+
+    .text-responsive {
+        @apply text-base sm:text-lg;
+    }
+
+    .heading-responsive {
+        @apply text-2xl sm:text-3xl lg:text-4xl font-bold;
+    }
+
+    .card-responsive {
+        @apply rounded-xl sm:rounded-2xl;
+    }
+
+    .btn-responsive {
+        @apply py-3 px-4 sm:py-2 sm:px-6 text-base sm:text-sm;
+    }
+
+    .input-responsive {
+        @apply py-3 px-4 text-base sm:py-2 sm:px-4;
+    }
+
+    /* Touch-friendly */
+    .touch-target {
+        @apply min-h-[44px] min-w-[44px];
+    }
+
+    .touch-target-lg {
+        @apply min-h-[48px] min-w-[48px];
+    }
+
+    /* Safe area */
+    .safe-top {
+        padding-top: env(safe-area-inset-top);
+    }
+
+    .safe-bottom {
+        padding-bottom: env(safe-area-inset-bottom);
+    }
+
+    .safe-left {
+        padding-left: env(safe-area-inset-left);
+    }
+
+    .safe-right {
+        padding-right: env(safe-area-inset-right);
+    }
+
+    /* Prevent zoom on iOS inputs */
+    @media screen and (max-width: 768px) {
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        input[type="number"],
+        input[type="tel"],
+        input[type="url"],
+        input[type="search"],
+        textarea,
+        select {
+            font-size: 16px !important;
+        }
+    }
+
+    /* QR page specific */
+    .qr-container {
+        @apply min-h-screen flex items-center justify-center p-4 safe-top safe-bottom;
+    }
+
+    .qr-card {
+        @apply w-full max-w-md bg-white rounded-2xl shadow-lg border border-gray-200 p-6 sm:p-8 card-responsive;
+    }
+
+    .qr-title {
+        @apply text-2xl sm:text-3xl font-bold text-black mb-2;
+    }
+
+    .qr-subtitle {
+        @apply text-gray-600 mb-6 text-base sm:text-lg;
+    }
+
+    .qr-token-box {
+        @apply p-4 bg-gray-50 rounded-xl border border-gray-200 text-left;
+    }
+
+    .qr-token-label {
+        @apply text-sm text-gray-800 font-medium;
+    }
+
+    .qr-token-value {
+        @apply font-mono text-sm text-gray-900 break-all;
+    }
+
+    .qr-status {
+        @apply text-sm mt-2 font-medium;
+    }
+
+    .qr-status-valid {
+        @apply text-green-600;
+    }
+
+    .qr-status-invalid {
+        @apply text-red-600;
+    }
+}

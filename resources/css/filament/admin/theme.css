@@ -1,0 +1,78 @@
+@import '../../../../vendor/filament/filament/resources/css/theme.css';
+
+@config '../../../../tailwind.config.js';
+
+/* MSA Automotriz Brand Colors */
+:root {
+    --msa-red: #E30613;
+    --msa-black: #111111;
+    --msa-white: #FFFFFF;
+    --msa-gray: #F4F4F4;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--msa-gray);
+}
+
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+/* Sidebar customization */
+.fi-sidebar {
+    @apply border-r border-gray-200;
+}
+
+.fi-sidebar-header {
+    @apply border-b border-gray-200;
+}
+
+/* Card hover effects */
+.fi-card {
+    @apply transition-all duration-200;
+}
+
+.fi-card:hover {
+    @apply shadow-md;
+}
+
+/* Button styles */
+.fi-btn-primary {
+    @apply font-semibold;
+}
+
+/* Table styles */
+.fi-ta-table th {
+    @apply font-semibold text-gray-700 uppercase text-xs tracking-wider;
+}
+
+/* Badge styles */
+.fi-badge {
+    @apply font-medium;
+}
+
+/* Input focus styles */
+.fi-input:focus {
+    @apply ring-2 ring-[#E30613] border-[#E30613];
+}
+
+/* Stats card */
+.fi-stats-overview-stat {
+    @apply rounded-xl;
+}
+
+/* Notification styles */
+.fi-notification {
+    @apply border-l-4 border-[#E30613];
+}

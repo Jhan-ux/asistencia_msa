@@ -1,0 +1,92 @@
+{
+    "name": "MSA Automotriz - Control de Asistencia",
+    "short_name": "MSA Asistencia",
+    "description": "Sistema profesional de control de asistencia para MSA Automotriz",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#FFFFFF",
+    "theme_color": "#111111",
+    "orientation": "portrait-primary",
+    "lang": "es-PE",
+    "scope": "/",
+    "categories": ["business", "productivity", "hr"],
+    "icons": [
+        {
+            "src": "/images/msa/icon-72.png",
+            "sizes": "72x72",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "/images/msa/icon-96.png",
+            "sizes": "96x96",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "/images/msa/icon-128.png",
+            "sizes": "128x128",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "/images/msa/icon-144.png",
+            "sizes": "144x144",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "/images/msa/icon-152.png",
+            "sizes": "152x152",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "/images/msa/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "/images/msa/icon-384.png",
+            "sizes": "384x384",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "/images/msa/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ],
+    "screenshots": [],
+    "related_applications": [],
+    "prefer_related_applications": false,
+    "shortcuts": [
+        {
+            "name": "Marcar Asistencia",
+            "short_name": "Marcar",
+            "description": "Registrar entrada o salida",
+            "url": "/asistencia",
+            "icons": [
+                {
+                    "src": "/images/msa/icon-192.png",
+                    "sizes": "192x192"
+                }
+            ]
+        },
+        {
+            "name": "Mi Historial",
+            "short_name": "Historial",
+            "description": "Ver mi historial de asistencia",
+            "url": "/historial",
+            "icons": [
+                {
+                    "src": "/images/msa/icon-192.png",
+                    "sizes": "192x192"
+                }
+            ]
+        }
+    ]
+}
