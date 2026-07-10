@@ -90,3 +90,30 @@ Panel de administración: `http://localhost/admin`
 ## Licencia
 
 Software propietario de MSA Automotriz.
+
+## Objetivo del Software
+
+Sistema de gestión de asistencia para empresas automotrices, que permite registrar y monitorear la puntualidad, ausencias y horarios de los empleados mediante geolocalización y notificaciones.
+
+## Funcionalidades principales
+
+- Registro de entrada y salida con geolocalización
+- Generación de reportes de asistencia por empleado y periodo
+- Notificaciones automáticas por correo electrónico
+- Gestión de permisos y vacaciones
+- Panel de control administrativo con estadísticas en tiempo real
+- Sistema de autenticación y autorización basado en roles
+- Geolocalización para verificación de ubicación mediante GPS
+- Generación de reportes PDF y Excel
+- Notificaciones automáticas por correo electrónico
+
+## Requisitos del sistema
+
+- PHP 8.3 o superior
+- MySQL 8 / MariaDB compatible
+- Node.js 20 o superior
+- Navegador moderno (Chrome, Firefox, Edge, Safari)
+- Extensión PHP `fileinfo` habilitada
+- Extensión PHP `zip` habilitada
+- Permisos de escritura en el directorio `storage`
+- Permisos de escritura en el directorio `bootstrap/cache`

@@ -59,3 +59,4 @@ class CheckMissedAttendances extends Command
         return Command::SUCCESS;
     }
 }
+
