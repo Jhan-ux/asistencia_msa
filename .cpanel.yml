@@ -1,6 +1,6 @@
----
+----
 deployment:
   tasks:
-    - export DEPLOYPATH=/home/msaautom/public_html/
+    - export DEPLOYPATH=/home/msaautom/public_html/asistencia.msaautomotriz.com
     - /bin/cp -R public/* $DEPLOYPATH
  
